@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Privacy Policy for Chat LLM." />
+    <title>Chat LLM — Privacy Policy</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<nav class="navbar">
+    <div class="navbar-inner">
+        <a href="index.html" class="navbar-brand"><span class="brand-dot"></span> Chat LLM</a>
+        <div class="navbar-links">
+            <a href="index.html">Support</a>
+            <a href="privacy-policy.html" class="active">Privacy</a>
+            <a href="terms.html">Terms</a>
+        </div>
+    </div>
+</nav>
+
+<main class="page">
+    <span class="eyebrow">Legal</span>
+    <h1>Privacy Policy for Chat LLM</h1>
+
+<p><strong>Last updated: 11 September 2026</strong></p>
+
+<p>
+Chat LLM is developed and maintained by <strong>David Picknell</strong> ("we", "us", "our").
+This Privacy Policy explains how the app handles your data and what information may be transmitted
+to external services when you use its features.
+</p>
+
+<p>
+Useful links:<br>
+- <a href="index.html">Support Page</a><br>
+- <a href="terms.html">Terms of Use</a>
+</p>
+
+<h2>1. On-Device Local AI Model</h2>
+
+<p>
+Chat LLM offers an optional on-device AI model that runs entirely on your device.
+The model is not bundled with the app: it is downloaded on demand from <strong>Hugging Face</strong>
+the first time you tap the Local LLM card in the model picker.
+After this initial download, the model runs locally and works offline.
+</p>
+
+<ul>
+    <li>The download itself contacts Hugging Face to fetch the model files; no chat content is sent during this step</li>
+    <li>The local model generates its replies entirely on your device</li>
+    <li>No chat content is ever sent to any AI provider or to us when using the local model</li>
+    <li>The app can function offline once the model is on the device</li>
+    <li>No account or API key is required</li>
+    <li>Prompts and responses are kept on your device; if you use iCloud, your conversations also back up to your own private iCloud (see Section 8)</li>
+    <li>You can delete the downloaded model from the model picker at any time to reclaim storage</li>
+</ul>
+
+<p>
+<strong>We do not have access to any conversations you have with the local model.</strong>
+</p>
+
+<h2>2. Free Cloud AI Access (Groq)</h2>
+
+<p>
+Chat LLM provides free cloud AI access without requiring an API key.
+When using free cloud AI:
+</p>
+
+<ul>
+    <li>Your text prompts and conversation content are sent to our backend server</li>
+    <li>Requests are forwarded to <strong>Groq</strong> to generate AI responses</li>
+    <li>Responses are returned to your device</li>
+    <li>No account or API key is required</li>
+</ul>
+
+<p>
+<strong>We do not store your prompts or responses.</strong>
+Messages are processed in real time and discarded after delivery.
+Free cloud access is text-only and does not support image or document uploads.
+</p>
+
+<h2>3. Reader and Text-to-Speech</h2>
+
+<p>
+Chat LLM's <strong>Reader</strong> is an audiobook-style player for PDFs, EPUBs, TXT files, pasted text,
+and webpages or documents shared into the app. Reader is also where any AI reply is read aloud (you
+share a message into Reader). Reader speaks text using a text-to-speech provider that you choose, per
+document, using your own API key for that provider:
+</p>
+
+<ul>
+    <li><strong>OpenRouter (Kokoro voice model)</strong> — requires your own OpenRouter API key</li>
+    <li><strong>MiniMax</strong> — requires your own MiniMax API key</li>
+    <li><strong>ElevenLabs</strong> — requires your own ElevenLabs API key</li>
+    <li><strong>Fish Audio</strong> — requires your own Fish Audio API key</li>
+    <li><strong>xAI</strong> — requires your own xAI API key, or sign in with your xAI account to use your xAI subscription</li>
+</ul>
+
+<ul>
+    <li>The text being synthesised is transmitted directly from your device to the selected provider using your own key or sign-in; document text is processed locally and only the text needed for the current and upcoming sentences is sent</li>
+    <li>Generated audio is downloaded to your device and cached locally so repeat playback does not re-incur a generation cost</li>
+    <li>You can export a whole document to a single audio file that is saved on your device; exporting sends the document text to your selected provider the same way playback does, and the resulting audio file is stored only on your device (it is not uploaded to us)</li>
+    <li>Generation costs are billed to your own provider account at that provider's standard rate</li>
+    <li>Your provider API keys are stored only on your device</li>
+    <li>When you import a webpage, the page is cleaned on your device by default; if you optionally add your own <strong>Groq</strong> API key, the webpage text may be sent to Groq to be tidied up for clearer narration</li>
+</ul>
+
+<p>
+<strong>We do not store message text, document text, or audio on our servers.</strong>
+</p>
+
+<h2>4. AI Image and Video Generation</h2>
+
+<p>
+Chat LLM can generate images and videos into the chat thread using third-party providers you choose.
+When you generate media:
+</p>
+
+<ul>
+    <li>Your prompt and any reference images you attach are transmitted directly from your device to the selected provider — <strong>OpenRouter</strong> (with your own OpenRouter API key) or <strong>xAI</strong> (with your own xAI API key or your xAI sign-in)</li>
+    <li>OpenRouter may route the request to different model providers depending on the model selected</li>
+    <li>The finished image or video is downloaded to your device and stored in the conversation it was requested from</li>
+    <li>Generation costs are billed by the provider to your own account at that provider's rates</li>
+</ul>
+
+<p>
+<strong>We do not store media prompts, reference images, or generated images or videos on our servers.</strong>
+</p>
+
+<h2>5. Grok Text Chat (with xAI Sign-In)</h2>
+
+<p>
+If you sign in with your xAI account, Grok text models become available in the model picker.
+When you chat with a Grok model:
+</p>
+
+<ul>
+    <li>Your messages and conversation content are transmitted directly from your device to <strong>xAI</strong> to generate AI responses, using your xAI subscription</li>
+    <li>Sign-in uses xAI's device-code flow; the resulting sign-in token is stored only on your device (in the iOS Keychain) and can be removed by signing out in the app</li>
+    <li>If you have also entered an xAI API key, the key is used instead of the sign-in</li>
+</ul>
+
+<p>
+<strong>We do not store your messages or responses on our servers.</strong>
+</p>
+
+<h2>6. LM Studio — Your Own Computer</h2>
+
+<p>
+Chat LLM can connect to <strong>LM Studio</strong> running on your own computer and use models hosted
+there. When you use this feature:
+</p>
+
+<ul>
+    <li>Your chat content is sent over your own private network connection (for example, a <strong>Tailscale</strong> connection) directly to your own computer</li>
+    <li>It is not sent to us, and it is not sent to any third-party cloud AI provider</li>
+    <li>The connection endpoint and any access token you configure are stored only on your device</li>
+    <li>If you configure MCP tool server names (from your LM Studio configuration), the model can invoke those tools; any external requests the tools make (for example, a web search) originate from your own computer, not from your phone</li>
+</ul>
+
+<h2>7. Voice Chat</h2>
+
+<p>
+Chat LLM supports real-time voice conversations through two optional backends. Gemini requires your own
+Gemini API key; Grok requires your own xAI API key, or you can sign in with your xAI account to use your
+xAI subscription instead of a key.
+</p>
+
+<ul>
+    <li><strong>Google Gemini:</strong> your spoken input, conversation content, and any images or photos you attach during a voice session are transmitted to <strong>Google</strong> to generate AI responses. Gemini may automatically perform Google Search queries to answer questions about current events, weather, or other live information. Your Gemini API key is stored only on your device.</li>
+    <li><strong>xAI Grok:</strong> your spoken input and conversation content are transmitted to <strong>xAI</strong> to generate AI responses. Your xAI API key is stored only on your device. If you sign in with your xAI account instead, the sign-in uses xAI's device-code flow and the resulting token is stored only on your device (in the iOS Keychain); you can remove it by signing out in the app.</li>
+    <li>Audio is processed in real time for speech recognition and response generation</li>
+    <li>Conversation transcripts may be stored locally on your device</li>
+</ul>
+
+<p>
+<strong>We do not store voice data or transcripts on our servers.</strong>
+</p>
+
+<h2>8. iCloud Sync (Apple iCloud)</h2>
+
+<p>
+Chat LLM backs up your settings, system prompts, conversations, and imported Reader documents to your own
+<strong>iCloud</strong> account so they restore across your devices and after reinstalling the app.
+</p>
+
+<ul>
+    <li>What is synced: app settings, generation settings, reading preferences, your selected voices, all of your system prompts (including the per-provider prompts and the secondary prompts used by the voice providers), your conversations, and your imported Reader documents (your Reader library)</li>
+    <li>This uses Apple's iCloud, tied to your Apple ID; the data is stored in your own private iCloud, not on our servers, and we have no access to it</li>
+    <li>If you are signed out of iCloud or it is unavailable, the app still works and your data is kept locally on your device</li>
+</ul>
+
+<h2>9. Bring Your Own API Key (Advanced Option)</h2>
+
+<p>
+Chat LLM allows you to connect your own API keys to access additional third-party AI services.
+If you choose to use this feature:
+</p>
+
+<ul>
+    <li>Content is transmitted directly from your device to the selected provider</li>
+    <li>Prompts, images, and documents are handled by that provider</li>
+    <li>API keys are stored only on your device</li>
+</ul>
+
+<p>
+These providers may include <strong>OpenRouter</strong> (text chat, web
+search, and image and video generation), <strong>Google Gemini</strong> (voice chat),
+<strong>xAI</strong> (voice chat, and — with a key or sign-in — Grok text chat, media generation, and
+Reader text-to-speech), <strong>OpenRouter (Kokoro)</strong>, <strong>MiniMax</strong>,
+<strong>ElevenLabs</strong>, and <strong>Fish Audio</strong> (Reader
+text-to-speech), plus an optional <strong>Groq</strong> key for webpage import cleanup and a connection to
+your own <strong>LM Studio</strong> server.
+If you use OpenRouter, OpenRouter may route requests to different model providers depending on the model
+selected. When OpenRouter web search is enabled, search queries are processed by OpenRouter as
+part of the request; the query is augmented with your device's country and timezone so search results are
+region-relevant, and no other personal information is included.
+</p>
+
+<p>
+We do not receive, store, or log content sent using your own API keys.
+</p>
+
+<h2>10. How Your Data Is Used</h2>
+
+<p>
+Chat LLM does not create user accounts, track usage, or collect analytics.
+We do not sell or share user data with advertisers.
+</p>
+
+<p><strong>The app does not do the following:</strong></p>
+
+<ul>
+    <li>Store prompts, images, documents, voice data, or generated audio or video on our servers</li>
+    <li>Store API keys or sign-in tokens on our servers</li>
+    <li>Track users across apps or websites</li>
+    <li>Include advertising or analytics SDKs</li>
+</ul>
+
+<h2>11. Third-Party Data Handling</h2>
+
+<p>
+While we do not retain your content, third-party AI providers and services may process or retain data
+according to their own privacy policies and terms:
+</p>
+
+<ul>
+    <li>Groq: <a href="https://groq.com/privacy-policy/">https://groq.com/privacy-policy/</a></li>
+    <li>Hugging Face (local model download only): <a href="https://huggingface.co/privacy">https://huggingface.co/privacy</a></li>
+    <li>Google (Gemini): <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+    <li>xAI: <a href="https://x.ai/legal/privacy-policy/">https://x.ai/legal/privacy-policy/</a> and <a href="https://x.ai/legal/terms-of-service/">https://x.ai/legal/terms-of-service/</a></li>
+    <li>OpenRouter: <a href="https://openrouter.ai/privacy">https://openrouter.ai/privacy</a></li>
+    <li>MiniMax: <a href="https://www.minimax.io/privacy-policy">https://www.minimax.io/privacy-policy</a></li>
+    <li>ElevenLabs: <a href="https://elevenlabs.io/privacy">https://elevenlabs.io/privacy</a></li>
+    <li>Fish Audio: <a href="https://fish.audio/privacy/">https://fish.audio/privacy/</a></li>
+    <li>Apple iCloud: <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></li>
+</ul>
+
+<h2>12. Security</h2>
+
+<p>
+All network communication uses secure HTTPS connections.
+Local data remains on your device unless transmitted to a selected AI provider.
+</p>
+
+<h2>13. Your Rights</h2>
+
+<p>
+Because we do not store personal data on our servers, there is no user data held by us
+to access, export, or delete.
+</p>
+
+<h2>14. Contact</h2>
+
+<p>
+<strong>Email:</strong>
+<a href="mailto:ferrraridave@icloud.com">ferrraridave@icloud.com</a>
+</p>
+
+<h2>15. Changes to This Policy</h2>
+
+<p>
+We may update this Privacy Policy from time to time.
+Continued use of the app indicates acceptance of the updated policy.
+</p>
+</main>
+
+<footer class="site-footer">
+    <p>Built by David Picknell.</p>
+    <p><a href="mailto:ferrraridave@icloud.com">Contact support</a></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Support for Chat LLM." />
+    <title>Chat LLM — Support</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<nav class="navbar">
+    <div class="navbar-inner">
+        <a href="index.html" class="navbar-brand"><span class="brand-dot"></span> Chat LLM</a>
+        <div class="navbar-links">
+            <a href="index.html" class="active">Support</a>
+            <a href="privacy-policy.html">Privacy</a>
+            <a href="terms.html">Terms</a>
+        </div>
+    </div>
+</nav>
+
+<main class="page">
+    <span class="eyebrow">Support</span>
+    <h1>Chat LLM — Support</h1>
+
+<p>
+    If you need help with Chat LLM, including model selection, image and video generation, API keys,
+    or any other issue, you can contact support directly at:<br>
+    <strong>Email:</strong>
+    <a href="mailto:ferrraridave@icloud.com">ferrraridave@icloud.com</a>
+</p>
+
+<p>
+    Useful links:<br>
+    - <a href="privacy-policy.html">Privacy Policy</a><br>
+    - <a href="terms.html">Terms of Use</a>
+</p>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>What is Chat LLM?</h3>
+
+<p>
+    <strong>Chat LLM</strong> is a privacy-focused AI chat app for iPhone and iPad. It offers a free
+    cloud AI model out of the box, an optional on-device AI model that runs entirely offline once
+    downloaded, and optional bring-your-own-key features: access to 300+ models via OpenRouter,
+    AI image and video generation, real-time voice chat with Google Gemini or xAI Grok, a connection
+    to your own computer's local models through LM Studio, and a document Reader that speaks PDFs,
+    EPUBs, text, and webpages aloud using your choice of premium text-to-speech voices. Sign in with
+    your xAI account and Grok text, voice, image, and video models join the line-up on your existing
+    xAI subscription. Your settings, system prompts, conversations, and Reader library back up to your
+    own iCloud automatically and restore across your devices and after a reinstall.
+</p>
+
+<h3>Do I need an account or API key?</h3>
+
+<p>
+    No account or API key is required to get started. The app includes free cloud AI access powered by Groq,
+    which works immediately on first launch.
+    You may optionally add your own API keys to unlock more: <strong>OpenRouter</strong> (300+ models,
+    web search, and image and video generation), <strong>Google Gemini</strong> (voice chat), and
+    the Reader text-to-speech providers <strong>OpenRouter (Kokoro)</strong>, <strong>MiniMax</strong>,
+    <strong>ElevenLabs</strong>, and <strong>Fish Audio</strong>. You can also sign in with your
+    <strong>xAI</strong> account instead of adding a key — that unlocks Grok voice chat, Grok text
+    models, and Grok image and video generation on your existing xAI subscription, and adds xAI to
+    Reader's voices. You can also connect to your own computer running <strong>LM Studio</strong>, and
+    optionally add a <strong>Groq</strong> key for tidier webpage import in Reader.
+</p>
+
+<h3>What models are supported?</h3>
+
+<p>
+    - Free cloud AI model powered by Groq (works immediately, no key required)<br>
+    - Optional on-device AI model (Llama 3.2, downloaded on demand from the model picker — runs locally and works offline once installed)<br>
+    - Optional access to 300+ third-party models via OpenRouter (requires your own OpenRouter key)<br>
+    - Optional AI image and video generation via OpenRouter media models, with per-model prices shown on the cards (requires your own OpenRouter key)<br>
+    - Optional Grok text chat, voice chat, and image and video generation with your own xAI key — or by signing in with your xAI account, using your existing xAI subscription<br>
+    - Optional connection to your own computer's local models through LM Studio over Tailscale<br>
+    - Optional real-time voice chat with Google Gemini Live (requires a Gemini API key)<br>
+    - Optional Reader text-to-speech via OpenRouter Kokoro, MiniMax, ElevenLabs, Fish Audio, or xAI (requires your own key for the chosen provider, or an xAI sign-in)
+</p>
+
+<h3>Can Chat LLM generate images and videos?</h3>
+
+<p>
+    Yes. Chat LLM can generate images and videos directly into the chat thread. Pick an image or
+    video model in the model picker — from <strong>OpenRouter</strong>'s media catalogues with your own
+    OpenRouter key, or from <strong>Grok</strong> with your xAI key or xAI sign-in — then describe what
+    you want. Media models show per-option pills (aspect ratio, resolution, duration and so on, depending
+    on the model), and each card shows the provider's price, per image or per second of video.
+</p>
+
+<p>
+    Generation and editing costs are billed to your own provider account. A finished image or video is
+    saved into the conversation it was requested from, even if you switch threads or models while it
+    renders, and you can save results to your photo library from the app.
+</p>
+
+<h3>Connect to your own computer with LM Studio</h3>
+
+<p>
+    Chat LLM can connect to <strong>LM Studio</strong> running on your own computer and use any model
+    you have loaded there — from your iPhone or iPad, anywhere — over a private
+    <a href="https://tailscale.com/">Tailscale</a> connection. You can browse, load, and unload your
+    LM Studio models directly from within Chat LLM, with a built-in connection test, and the chat
+    experience is identical to every other provider.
+</p>
+
+<p>
+    Because the models run on your own hardware, there are no per-message API credits, no rate limits,
+    and no content restrictions — the only cost is your own electricity and broadband. Your chat content
+    is sent over your private network connection to your own machine; it is not sent to us or to any
+    third-party cloud provider. If you name MCP tool servers from your LM Studio configuration in the
+    app's settings, the model can use them — web search, for example — and those tool calls are made
+    by your own computer, not by your phone.
+</p>
+
+<p>
+    <strong>What you need:</strong> LM Studio installed on your computer, and Tailscale installed on both
+    your computer and your iPhone/iPad (both free).
+</p>
+
+<h3>What is real-time web search?</h3>
+
+<p>
+    Chat LLM supports two forms of real-time web search:
+</p>
+<p>
+    <strong>OpenRouter Web Search (text chat):</strong><br>
+    When enabled in settings, OpenRouter performs a live web search before the selected model responds
+    and feeds the results into its context. This works with any OpenRouter model and is useful for
+    current events, news, prices, or anything beyond the model's training data.
+    Search results are region-aware: the app passes your device locale to the search step so users
+    outside the US receive region-relevant sources on the first attempt.
+    A small per-search fee (~$0.004) is charged to your OpenRouter account on top of the normal model cost.
+</p>
+<p>
+    <strong>Gemini Voice Chat Web Search:</strong><br>
+    Real-time voice chat powered by Gemini Live includes built-in Google Search grounding at no extra cost.
+    Gemini automatically searches the web when you ask about current events, weather, sports results,
+    or other live information, and weaves the results naturally into its spoken reply.
+</p>
+
+<h3>What is real-time Voice Chat?</h3>
+
+<p>
+    Chat LLM offers real-time spoken conversations with AI through two optional backends:
+</p>
+<p>
+    <strong>Google Gemini Live</strong> (requires a Gemini API key): natural real-time conversation with
+    a choice of voices, built-in Google Search grounding so it can answer questions about current events
+    and live information, and the ability to attach photos or camera images mid-conversation for Gemini
+    to discuss. Spoken input and conversation content are processed by Google.
+</p>
+<p>
+    <strong>xAI Grok</strong> (requires an xAI API key, or sign in with your xAI account to use your
+    existing xAI subscription — no key needed): a fast, real-time voice backend with a large,
+    automatically-updated library of voices spanning many languages and accents. Spoken input and
+    conversation content are processed by xAI.
+</p>
+<p>
+    Each backend has its own system prompts, so the assistant's personality, accent, speech style, and
+    behaviour can be shaped independently for each one. Both voice settings sheets include a
+    "silence before turn ends" control so you can tune how long the assistant waits after you stop
+    speaking.
+</p>
+
+<h3>How do I hear an AI reply read aloud?</h3>
+
+<p>
+    Spoken playback is handled by <strong>Reader</strong>, the app's dedicated playback screen.
+    To hear any AI reply aloud, long-press the message and share it into Reader, where it is read using your
+    chosen text-to-speech voice with full transport and lock-screen controls. See Reader mode below for the
+    available voices.
+</p>
+
+<h3>What is Reader mode?</h3>
+
+<p>
+    Reader mode turns Chat LLM into an audiobook player for your own content. Select Reader from the
+    model picker, then import a PDF, EPUB, or TXT file, paste any text, or share a webpage or document
+    into the app from the iOS share sheet — Reader speaks it aloud, sentence by sentence.
+</p>
+
+<p>
+    Choose from five text-to-speech providers, set per document:
+    <strong>OpenRouter Kokoro</strong> (the dirt-cheap everyday option),
+    <strong>MiniMax</strong> (very high quality and great value),
+    <strong>ElevenLabs</strong> (expressive narration, including your own cloned voices),
+    <strong>Fish Audio</strong> (a huge library of expressive community and custom voices across countless languages and accents, at excellent value), and
+    <strong>xAI Grok</strong> (on your xAI subscription when you sign in, or with your own xAI key).
+    Each uses your own API key for the chosen provider, except xAI, which can also use your sign-in.
+</p>
+
+<p>
+    You can also <strong>export a whole document to a single audio file</strong> saved on your device.
+    Once exported, the document plays back from that saved file &mdash; so you can listen offline and
+    without spending your provider credits again &mdash; and you can share the audio file out to other apps.
+    Exported files are stored on your device and also appear in the Files app under Chat LLM &rarr; Reader.
+    The one-off export uses your chosen voice provider just like normal playback does.
+</p>
+
+<p>
+    Tap any sentence to jump straight to it, and adjust voice and playback speed per document.
+    Your position in each document is saved automatically so you can pick up exactly where you left off,
+    and a built-in library keeps all your imported documents in one place.
+    Your MiniMax and ElevenLabs account voices refresh automatically each time you open Reader, you can
+    search large voice libraries — including Fish Audio's millions of community voices — and you can star
+    favourites. Generation costs are billed to your own provider account — a fraction of a cent per request
+    with Kokoro; Fish Audio is inexpensive pay-as-you-go; MiniMax and ElevenLabs vary by plan.
+</p>
+
+<h3>Do my chats and settings sync across devices?</h3>
+
+<p>
+    Yes. Chat LLM backs up your settings, all of your system prompts — including the individual
+    system prompts for each provider and the secondary prompts used by the voice providers — your
+    conversations, and your imported Reader documents to your own <strong>iCloud</strong> account, so
+    they restore automatically across your devices and after a reinstall. This uses Apple's iCloud; the
+    data stays in your own private iCloud and we have no access to it. If you are signed out of iCloud,
+    everything still works and stays on your device.
+</p>
+
+<h3>How is my data handled?</h3>
+
+<p>
+    <strong>On-Device AI (Local Llama model):</strong><br>
+    When using the on-device Llama model, all processing happens entirely on your device.
+    No messages, data, or personal information are sent to any server.
+    The model itself is downloaded from Hugging Face on first use; only the download itself contacts
+    Hugging Face, no chat content is ever sent there.
+</p>
+
+<p>
+    <strong>Free Cloud AI (Groq):</strong><br>
+    Messages and conversation content are sent to <strong>Groq</strong> to generate AI responses.
+    Conversations are not stored on our servers.
+</p>
+
+<p>
+    <strong>Bring Your Own API Key (OpenRouter):</strong><br>
+    When you use your own OpenRouter API key, messages and content are sent directly to
+    <strong>OpenRouter</strong>, which may route requests to different model providers depending on the
+    model selected.
+    When OpenRouter web search is enabled, search queries are also processed by OpenRouter.
+    API keys are stored only on your device.
+</p>
+
+<p>
+    <strong>LM Studio:</strong><br>
+    If you connect Chat LLM to LM Studio running on your own computer, your chat content is sent over
+    your private network / Tailscale connection directly to your own machine. It is not sent to us or
+    to any third-party cloud provider. If you configure MCP tool servers (such as web search), the model
+    calls them from your own computer — any external requests those tools make originate from your
+    machine, not from your phone.
+</p>
+
+<p>
+    <strong>Voice Chat (Google Gemini):</strong><br>
+    When using Gemini voice chat, spoken input, conversation content, and any images
+    you attach are sent to <strong>Google</strong> to generate AI responses.
+    Google Search grounding may be used automatically to answer questions requiring live information.
+    No voice data or transcripts are stored on our servers.
+    Your Gemini API key is stored only on your device.
+</p>
+
+<p>
+    <strong>Voice Chat (xAI Grok):</strong><br>
+    When using Grok voice chat, spoken input and conversation content are sent to
+    <strong>xAI</strong> to generate AI responses.
+    No voice data or transcripts are stored on our servers.
+    Your xAI API key is stored only on your device. If you sign in with your xAI account instead,
+    the sign-in token is likewise stored only on your device.
+</p>
+
+<p>
+    <strong>Grok text chat (with xAI sign-in):</strong><br>
+    When you are signed in with your xAI account, Grok text models appear in the model picker.
+    Messages and conversation content are sent to <strong>xAI</strong> to generate AI responses,
+    using your xAI subscription. No conversation content is stored on our servers.
+</p>
+
+<p>
+    <strong>AI image and video generation (OpenRouter and xAI):</strong><br>
+    When generating images or videos, your prompt and any reference images you attach are
+    sent directly from your device to the provider you selected — <strong>OpenRouter</strong> (with your
+    own OpenRouter key) or <strong>xAI</strong> (with your own xAI key or your xAI sign-in). The finished
+    image or video is downloaded to your device and stored in the conversation it was requested from.
+    Nothing is stored on our servers.
+</p>
+
+<p>
+    <strong>Reader &amp; Text-to-Speech:</strong><br>
+    Reader sends the text being synthesised directly from your device to the text-to-speech provider you
+    select — <strong>OpenRouter</strong> (Kokoro), <strong>MiniMax</strong>, <strong>ElevenLabs</strong>, <strong>Fish Audio</strong>, or
+    <strong>xAI</strong> — using your own API key for that provider (or your xAI sign-in for xAI). The generated audio is downloaded to your device and
+    cached locally so repeat playback does not re-incur a generation cost. You can also export a whole
+    document to a single audio file; exporting sends the text to your chosen provider the same way playback
+    does, and the resulting audio file is saved only on your device. No document text or audio is
+    stored on our servers, and your provider API keys are stored only on your device.
+</p>
+
+<p>
+    <strong>Webpage import cleanup (optional):</strong><br>
+    Reader cleans imported webpages on your device by default. If you add your own
+    <strong>Groq</strong> API key, webpage text can optionally be sent to Groq to be tidied up for clearer
+    narration. This is optional and off unless you add a Groq key.
+</p>
+
+<p>
+    <strong>iCloud Sync (Apple iCloud):</strong><br>
+    Your settings, system prompts, conversations, and imported Reader documents are backed up to your personal
+    <strong>iCloud</strong> account so they restore across your devices and after a reinstall. This uses Apple's
+    iCloud; the data stays in your own private iCloud and we have no access to it.
+</p>
+
+<h3>Can I use the app offline?</h3>
+
+<p>
+    The optional on-device Llama model works fully offline once downloaded
+    from the model picker — no internet connection is required after that initial download.
+    All other features require a connection: Groq free chat, OpenRouter, image and video generation,
+    Gemini and Grok voice chat, Grok text chat, Reader text-to-speech, and LM Studio (which needs a
+    network connection to your own computer).
+</p>
+
+<h3>Why can't I upload images or documents?</h3>
+
+<p>
+    Image and document uploads are only available when using models that support vision or document input.
+    Feature availability depends on the selected model.
+</p>
+
+<h3>What devices are supported?</h3>
+
+<p>
+    Chat LLM supports iPhone and iPad running iOS 18.0 or later.
+</p>
+
+<h3>How do I report a bug?</h3>
+
+<p>
+    Should you have a bug to report, please email details and reproduction steps to:<br>
+    <strong>Email:</strong>
+    <a href="mailto:ferrraridave@icloud.com">ferrraridave@icloud.com</a>
+</p>
+</main>
+
+<footer class="site-footer">
+    <p>Built by David Picknell.</p>
+    <p><a href="mailto:ferrraridave@icloud.com">Contact support</a></p>
+</footer>
+</body>
+</html>
